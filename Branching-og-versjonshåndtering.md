@@ -1,4 +1,3 @@
-# Branching og versjonshåndtering 
 **Ansvarlig:** *Bits AS,* Kristoffer Holm - [kristoffer.holm@bits.no](mailto:kristoffer.holm@bits.no)
 
 **Sist oppdatert:** *18.02.2022*
@@ -33,12 +32,13 @@ wip/sikkerhet-ved-mellomfinansiering
 
 ### Merging
 Når en endring i en branch er ferdigstilt kan den merges med Master. Dette gjøres via en pull-request i GitHub.
-Når Pull-Requesten opprettes er det ønskelig at man setter alle som man ønsker skal se igjennom endringen som en reviewer.
-I alle Pull-Requests skal også noen fra Bits inkluderes, og det er Bits som har ansvaret for å merge branchen inn i master og oppdatere versjoneringen.
+Når Pull-Requesten opprettes skal man sette alle som man ønsker skal se igjennom endringen som en reviewer.
+I alle Pull-Requests skal også prosjektleder inkluderes, og det er Bits som har ansvaret for å merge branchen inn i master og oppdatere med ny release. 
 
 ## Versjonering og Release
-Når alle endringer som er planlagt for en ny release er tilstede i Master skal en ny release publiseres. Dette gjøres via GitHubs Release tag system.
+Når alle endringer som er planlagt for en ny release er tilstede i Master skal en ny release publiseres, dvs at hver gang det har skjedd en endring i Master skal dette føre til en ny release. Dette gjøres via GitHubs Release tag system.
 Alle releaser vil være tilstede i Master, men release taggen vil gjøre det mulig å hente og inspisere tidligere versjoner.
+Det er Bits som er ansvarlig for å publisere nye releaser, og dette vil gjøres som en del av Mergingen av brancher.
 Med release-tag systemet kan man navigere tilbake til hvilken som helst release ved å benytte URLen:
 ```
 https://github.com/bitsnorge/e-tinglysing-afpant/tree/{Versjonstall}
