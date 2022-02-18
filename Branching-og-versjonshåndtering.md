@@ -1,4 +1,4 @@
-# Branching og versjonering
+# Branching og versjonshåndtering 
 **Ansvarlig:** *Bits AS,* Kristoffer Holm - [kristoffer.holm@bits.no](mailto:kristoffer.holm@bits.no)
 
 **Sist oppdatert:** *18.02.2022*
